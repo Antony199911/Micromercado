@@ -1,2 +1,3 @@
-# Micromercado
-Proyecto final
+# proyecto_heladeria
+
+A new Flutter project.
